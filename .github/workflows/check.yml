@@ -1,0 +1,15 @@
+name: check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: if [ -f package-lock.json ]; then npm ci; fi
+      - run: npm run check
+# A deploy job belongs in this file with `needs: check`, so nothing is published while a check is red.

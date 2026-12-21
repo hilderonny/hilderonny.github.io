@@ -1,0 +1,25 @@
+{
+  "words": {
+    "CLAUDE.md": 400,
+    "docs/status.md": 300,
+    "docs/decisions/README.md": 1500,
+    "docs/decisions/*.md": 600,
+    "docs/architecture/*.md": 800,
+    "docs/meta/authoring.md": 600,
+    "plans/README.md": 400,
+    ".claude/skills/*/SKILL.md": 400
+  },
+  "required": [
+    "CLAUDE.md",
+    "README.md",
+    "docs/spec.md",
+    "docs/status.md",
+    "docs/decisions/README.md",
+    "docs/archive.md",
+    "docs/glossary.md",
+    "docs/architecture/README.md",
+    "docs/meta/authoring.md",
+    "plans/README.md",
+    ".claude/settings.json"
+  ]
+}

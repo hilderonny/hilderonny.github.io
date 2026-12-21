@@ -1,0 +1,3 @@
+#!/bin/sh
+# Commit only when all checks are green (activated by the SessionStart hook in .claude/settings.json).
+npm run check --silent
