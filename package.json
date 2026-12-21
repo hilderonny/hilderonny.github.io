@@ -1,11 +1,14 @@
 {
-  "name": "kiprojektvorlage",
+  "name": "hilderonny.github.io",
   "private": true,
   "license": "0BSD",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "test:meta": "node --test tests/meta.test.mjs",
-    "check": "npm run test:meta"
+    "check": "npm run test:meta && npm run test:unit",
+    "test:unit": "node --test tests/board.test.mjs"
   }
 }

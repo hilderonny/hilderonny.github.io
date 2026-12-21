@@ -1,7 +1,7 @@
-# CLAUDE.md – <PROJECT>
+# CLAUDE.md – hilderonny.github.io
 
 ## Goal
-<One paragraph: what the product is, for whom, and its hard boundaries.>
+Landing page for Ronny's GitHub Pages projects, styled as a medieval notice board. Static files served from `main`; no build, no third-party requests.
 Product spec (German, worked out with the owner, authoritative): `docs/spec.md`.
 
 **Start every session by reading `docs/status.md`.** Read other docs only when the task needs them (doc map below).
@@ -10,7 +10,7 @@ Product spec (German, worked out with the owner, authoritative): `docs/spec.md`.
 ```
 npm run check    # everything that must be green before a commit (pre-commit hook and CI run it)
 ```
-<Add project commands here: dev server, build, tests.>
+python3 -m http.server   # preview on :8000
 
 ## Roles
 - The owner decides goals, scope and everything users see. Claude proposes and implements.
@@ -28,7 +28,7 @@ npm run check    # everything that must be green before a commit (pre-commit hoo
 - Domain logic is pure (no UI, no clock, no randomness unless injected) and tested without a browser.
 - A rule that can be checked by a test or hook is enforced there, not only written here.
 - Language: everything Claude reads (this file, `docs/`, `plans/`, skills, code, commits) is English; UI, `README.md` and `docs/spec.md` are German. Terms: `docs/glossary.md`.
-- Do not build: <explicit list of what is out of scope>.
+- Do not build: accounts, tracking, CDNs, dynamic player data (levels, quests).
 
 ## Changing instructions or the process
 Before editing this file, `docs/meta/`, `plans/README.md` or `.claude/`: read `docs/meta/authoring.md` and use `/change-process`.

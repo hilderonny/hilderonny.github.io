@@ -26,3 +26,4 @@ One file per decision: `NNNN-short-title.md` (four digits, no gaps, never renumb
 | [0002](0002-instruction-size-limits.md) | Size limits for instructions, enforced by test | accepted |
 | [0003](0003-start-project-dialogue.md) | New projects start with `/start-project` in dialogue | accepted |
 | [0004](0004-one-file-per-decision.md) | One file per decision with context and alternatives | accepted |
+| [0005](0005-static-site-self-hosted-fonts.md) | Static site with self-hosted fonts and data-driven notices | assumption |
