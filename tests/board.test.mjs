@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { NOTICES, TOOLS, DEVICES } from '../assets/projects.js';
 import { esc, renderNotice, renderNotices, renderTools, deviceBadge } from '../assets/board.js';
 
@@ -7,6 +8,7 @@ test('every notice names a known device and an https link', () => {
   for (const n of NOTICES) {
     assert.ok(DEVICES[n.device], `${n.id}: device ${n.device}`);
     assert.match(n.url, /^https:\/\//, n.id);
+    assert.ok(existsSync(new URL(`../${n.shot}`, import.meta.url)), `${n.id}: screenshot ${n.shot}`);
   }
   for (const t of TOOLS) assert.match(t.url, /^https:\/\//, t.name);
 });
@@ -25,6 +27,7 @@ test('a notice shows name, device label and link', () => {
   assert.ok(html.includes(NOTICES[0].name));
   assert.ok(html.includes(DEVICES[NOTICES[0].device].label));
   assert.ok(html.includes(`href="${NOTICES[0].url}"`));
+  assert.ok(html.includes(`src="${NOTICES[0].shot}"`));
 });
 
 test('an unknown device fails loudly', () => {

@@ -12,6 +12,7 @@ export const DEVICES = {
 export const NOTICES = [
   {
     id: 'lernwelten',
+    shot: 'assets/shots/lernwelten.webp',
     kicker: 'Gesucht: Wissbegierige',
     name: 'Lernwelten',
     text: 'Lernpfade durch Dschungel und Wüste. Sammle Erfahrung, steige auf und kleide deinen Recken neu ein.',
@@ -22,6 +23,7 @@ export const NOTICES = [
   },
   {
     id: 'chemiewelten',
+    shot: 'assets/shots/chemiewelten.webp',
     kicker: 'Aus dem Laboratorium',
     name: 'Chemiewelten',
     text: 'Atome verbinden, Stoffe erhitzen, Gleichungen ins Gleichgewicht bringen. Alchemie, aber richtig.',
@@ -32,6 +34,7 @@ export const NOTICES = [
   },
   {
     id: 'zehnfinger',
+    shot: 'assets/shots/zehnfinger.webp',
     kicker: 'Schreiberlehrlinge gesucht',
     name: 'Zehnfinger',
     text: 'Lerne das Schreiben mit zehn Fingern. Wehre den Meteoritenschauer ab und verdiene dir eine Urkunde.',
@@ -42,6 +45,7 @@ export const NOTICES = [
   },
   {
     id: 'npc-welt',
+    shot: 'assets/shots/npc-welt.webp',
     kicker: 'Neues aus den Dörfern',
     name: 'NPC-Welt',
     text: 'Eine weite Pixelwelt, deren Bewohner essen, schlafen, lernen und sich erinnern.',
@@ -52,6 +56,7 @@ export const NOTICES = [
   },
   {
     id: 'computerlinguistik',
+    shot: 'assets/shots/computerlinguistik.webp',
     kicker: 'Für Gelehrte und Grübler',
     name: 'Computer\u00ADlinguistik', // soft hyphen for narrow notices
     text: 'Sätze zerlegen nach festen Regeln, mit einem Wörterbuch, das mit dir wächst.',
@@ -62,6 +67,7 @@ export const NOTICES = [
   },
   {
     id: 'kleinprojekte',
+    shot: 'assets/shots/kleinprojekte.webp',
     kicker: 'Für Baumeister',
     name: 'Kleinprojekte',
     text: 'Aufgaben, Termine und Kosten deiner eigenen Vorhaben, sicher verwahrt auf deinem Gerät.',

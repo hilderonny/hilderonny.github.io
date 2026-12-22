@@ -26,7 +26,7 @@ export function renderNotice(n, i, devices) {
   return `<li><a class="notice" href="${esc(n.url)}" style="${style}">
   <span class="kicker">${esc(n.kicker)}</span>
   <h2>${esc(n.name)}</h2>
-  <p>${esc(n.text)}</p>
+  <span class="notice-body"><p>${esc(n.text)}</p><span class="print"><img src="${esc(n.shot)}" alt="Bildschirmfoto von ${esc(n.name)}" width="320" height="180" loading="lazy"></span></span>
   ${deviceBadge(n.device, devices)}
   <span class="notice-foot"><span class="cta">${esc(n.cta)} →</span><span class="seal" aria-hidden="true">${esc(n.name[0])}</span></span>
 </a></li>`;

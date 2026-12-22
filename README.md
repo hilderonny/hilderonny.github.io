@@ -9,7 +9,7 @@ Das Schwarze Brett: zentrale Einstiegsseite zu meinen Spielen, Lern-Apps und Wer
 - Keine Anmeldung, kein Tracking, keine fremden Server: Die Schriften liegen im Repository.
 
 ## Neues Projekt aufhängen
-Einen Eintrag in `assets/projects.js` unter `NOTICES` ergänzen (Name, Text, Link, Zielgerät, Siegelfarbe).
+Einen Eintrag in `assets/projects.js` unter `NOTICES` ergänzen (Name, Text, Link, Zielgerät, Siegelfarbe) und einen Screenshot unter `assets/shots/<id>.webp` (320×180) ablegen.
 
 ## Lokal ansehen und prüfen
 ```

@@ -6,7 +6,7 @@ _Entsteht im Dialog zwischen Auftraggeber und Claude (`/start-project`). Danach 
 Zentrale Einstiegsseite unter https://hilderonny.github.io für alle, die Ronnys Spiele und Werkzeuge finden wollen. Gestaltet als mittelalterliches Schwarzes Brett aus Holz.
 
 ## Funktionen
-- Jedes spielbare GitHub-Pages-Projekt hängt als Pergament-Aushang an der Tafel: Aufruf, Name, kurze Beschreibung, Zielgerät, Link.
+- Jedes spielbare GitHub-Pages-Projekt hängt als Pergament-Aushang am Brett: Aufruf, Name, kurze Beschreibung, kleiner schwarz-weißer Screenshot (schräg neben den Text geklebt), Zielgerät, Link.
 - Zielgeräte: „Für Smartphones gemacht“, „Für PC und Laptop mit Tastatur“, „Läuft auf jedem Gerät“.
 - Werkzeuge ohne Pages-Auftritt stehen im Bereich „Aus der Schmiede“ und verlinken auf ihr Repository.
 
