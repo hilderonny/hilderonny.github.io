@@ -1,6 +1,6 @@
 # hilderonny.github.io
 
-Die Gildentafel: zentrale Einstiegsseite zu meinen Spielen, Lern-Apps und Werkzeugen.
+Das Schwarze Brett: zentrale Einstiegsseite zu meinen Spielen, Lern-Apps und Werkzeugen.
 
 **Adresse:** https://hilderonny.github.io
 
