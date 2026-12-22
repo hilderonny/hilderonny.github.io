@@ -1,6 +1,6 @@
 # hilderonny.github.io
 
-Die Anschlagstafel: zentrale Einstiegsseite zu meinen Spielen, Lern-Apps und Werkzeugen.
+Die Gildentafel: zentrale Einstiegsseite zu meinen Spielen, Lern-Apps und Werkzeugen.
 
 **Adresse:** https://hilderonny.github.io
 
