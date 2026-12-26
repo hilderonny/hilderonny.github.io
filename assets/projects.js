@@ -76,6 +76,17 @@ export const NOTICES = [
     device: 'any',
     seal: '#7a2410',
   },
+  {
+    id: 'blubb',
+    shot: 'assets/shots/blubb.webp',
+    kicker: 'Frisch vom Hafen',
+    name: 'Blubb!',
+    text: 'Lass Meerestiere ins Becken fallen. Zwei gleiche verschmelzen zum nächstgrößeren, von der Perle bis zum Wal.',
+    cta: 'Ins Becken tauchen',
+    url: `${PAGES}blubb/`,
+    device: 'any',
+    seal: '#1f6470',
+  },
 ];
 
 export const TOOLS = [
