@@ -9,6 +9,7 @@ const PAPERS = ['#f1e2bf', '#ecd9b0', '#f4e7c8'];
 const ICONS = {
   phone: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
   laptop: '<rect x="4" y="4" width="16" height="11" rx="1"/><path d="M2 19h20"/>',
+  tablet: '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M11 18h2"/>',
   any: '<rect x="2" y="5" width="13" height="10" rx="1"/><path d="M1 18h15"/><rect x="17" y="8" width="6" height="12" rx="1"/>',
 };
 

@@ -6,6 +6,7 @@ const REPOS = 'https://github.com/hilderonny/';
 export const DEVICES = {
   phone: { label: 'Für Smartphones gemacht', icon: 'phone' },
   keyboard: { label: 'Für PC und Laptop mit Tastatur', icon: 'laptop' },
+  tablet: { label: 'Für Tablets gemacht', icon: 'tablet' },
   any: { label: 'Läuft auf jedem Gerät', icon: 'any' },
 };
 
@@ -86,6 +87,17 @@ export const NOTICES = [
     url: `${PAGES}blubb/`,
     device: 'any',
     seal: '#1f6470',
+  },
+  {
+    id: 'mergegame',
+    shot: 'assets/shots/mergegame.webp',
+    kicker: 'Nachricht aus dem Silberkar',
+    name: 'Gondel Sieben',
+    text: 'Bring eine stillgelegte Seilbahn wieder in Gang: Ziehe gleiche Dinge zusammen und renoviere Station für Station.',
+    cta: 'Zur Talstation fahren',
+    url: `${PAGES}mergegame/`,
+    device: 'tablet',
+    seal: '#a33b20',
   },
 ];
 
