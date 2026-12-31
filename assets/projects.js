@@ -99,6 +99,17 @@ export const NOTICES = [
     device: 'tablet',
     seal: '#a33b20',
   },
+  {
+    id: 'rpg',
+    shot: 'assets/shots/rpg.webp',
+    kicker: 'Geschichtenerzähler gesucht',
+    name: 'RPG',
+    text: 'Male deine eigene Welt, erwecke ihre Bewohner zum Leben und erkunde sie selbst. Gebaut wird am PC, gespielt überall.',
+    cta: 'Ins Abenteuer ziehen',
+    url: `${PAGES}rpg/`,
+    device: 'any',
+    seal: '#3f4f8a',
+  },
 ];
 
 export const TOOLS = [
